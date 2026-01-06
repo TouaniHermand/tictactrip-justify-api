@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Text Justify API
 
 API REST pour justifier du texte avec authentification par token et rate limiting.
@@ -228,3 +229,6 @@ Les commits suivent la convention Conventional Commits :
 ## Licence
 
 MIT
+=======
+# tictactrip-justify-api
+>>>>>>> 3fb1e126ce0a0f3f1f74ab4165081cdf97745bec
